@@ -19,7 +19,6 @@
       <!-- Form card -->
       <div class="card p-8 shadow-card">
         <h2 class="font-display text-xl font-600 text-white mb-1">Iniciar sesión</h2>
-        <p class="text-ink-500 text-sm mb-6">Usa cualquier email y contraseña (4+ chars)</p>
 
         <div class="space-y-4">
           <div>
@@ -60,12 +59,8 @@
             <span>{{ authStore.isLoading ? 'Iniciando...' : 'Entrar al sistema' }}</span>
           </button>
         </div>
-
         <!-- Demo hint -->
         <div class="mt-6 pt-6 border-t border-ink-800">
-          <p class="text-ink-600 text-xs text-center">
-            Demo: <span class="text-ink-400 font-mono">admin@demo.com</span> / <span class="text-ink-400 font-mono">demo123</span>
-          </p>
         </div>
       </div>
     </div>
